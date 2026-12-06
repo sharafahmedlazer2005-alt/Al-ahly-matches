@@ -1,0 +1,10 @@
+# The database is created automatically when the app starts.
+fixtures.db
+
+# Python cache files.
+__pycache__/
+*.pyc
+
+# Virtual environment.
+.venv/
+venv/
